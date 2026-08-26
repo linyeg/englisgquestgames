@@ -7,5 +7,6 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
-  base: '/englisgquest_lettersgame/',
+  // Usa './' para que las rutas sean relativas y funcione tanto en Netlify como en GitHub Pages
+  base: './',
 });
