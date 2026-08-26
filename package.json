@@ -7,8 +7,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
+    "build": "pnpm exec vite build",
+  "preview": "vite preview",
     "postinstall": "chmod +x node_modules/.bin/*",
     "predeploy": "pnpm run build",
   "deploy": "gh-pages -d dist"
